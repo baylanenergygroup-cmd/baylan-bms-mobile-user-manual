@@ -1,0 +1,5 @@
+/* PDF-only: page margins and localized page number. */
+@page {
+  margin: 18mm 16mm 20mm 16mm;
+  @bottom-right { content: 'Sayfa ' counter(page); font-size: 9pt; color: #666; }
+}
