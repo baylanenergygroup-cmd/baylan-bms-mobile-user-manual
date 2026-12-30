@@ -1269,17 +1269,6 @@
   
 </li>
         
-          <li class="md-nav__item">
-  <a href="#other" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Other
-      
-    </span>
-  </a>
-  
-</li>
-        
       </ul>
     </nav>
   
@@ -2017,17 +2006,6 @@
   
 </li>
         
-          <li class="md-nav__item">
-  <a href="#other" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Other
-      
-    </span>
-  </a>
-  
-</li>
-        
       </ul>
     </nav>
   
@@ -2138,7 +2116,6 @@
 <table>
 <thead>
 <tr>
-<th>Code</th>
 <th>Command</th>
 <th style="text-align: center;">Read</th>
 <th style="text-align: center;">Write</th>
@@ -2147,81 +2124,64 @@
 </thead>
 <tbody>
 <tr>
-<td>01</td>
 <td>Meter No</td>
 <td style="text-align: center;">✅</td>
 <td style="text-align: center;">✅</td>
 <td>Reads or changes the 8-digit meter number.</td>
 </tr>
 <tr>
-<td>22</td>
 <td>Meter Status(Active/Passive)</td>
 <td style="text-align: center;">✅</td>
 <td style="text-align: center;">✅</td>
 <td>Reads whether the meter is active or passive. When writing, you enter the meter number and set the meter active or passive; you can also clear the consumption.</td>
 </tr>
 <tr>
-<td>02</td>
 <td>Alerts</td>
 <td style="text-align: center;">✅</td>
 <td style="text-align: center;">✅</td>
 <td>Reads the alerts on the meter (for example magnetic tamper, leakage, battery low). Writing resets the alerts; there is no value to enter.</td>
 </tr>
 <tr>
-<td>26</td>
 <td>Ultrasonic Alerts</td>
 <td style="text-align: center;">✅</td>
 <td style="text-align: center;">✅</td>
 <td>Does the same on ultrasonic meters.</td>
 </tr>
 <tr>
-<td>03</td>
 <td>RTC Time</td>
 <td style="text-align: center;">✅</td>
 <td style="text-align: center;">✅</td>
 <td>Reads or sets the meter's date and time.</td>
 </tr>
 <tr>
-<td>04</td>
 <td>Version</td>
 <td style="text-align: center;">✅</td>
 <td style="text-align: center;">—</td>
 <td>Reads the meter's firmware version.</td>
 </tr>
 <tr>
-<td>24</td>
 <td>Operation Menu</td>
 <td style="text-align: center;">✅</td>
 <td style="text-align: center;">✅</td>
 <td>Reads whether the meter's operation menu is on; turns the menu on or off.</td>
 </tr>
 <tr>
-<td>0D</td>
 <td>Battery</td>
 <td style="text-align: center;">✅</td>
 <td style="text-align: center;">—</td>
 <td>Reads the battery voltage.</td>
 </tr>
 <tr>
-<td>0C</td>
 <td>Reset Counter</td>
 <td style="text-align: center;">✅</td>
 <td style="text-align: center;">✅</td>
 <td>Reads or changes the value that counts how many times the meter has restarted.</td>
 </tr>
 <tr>
-<td>0E</td>
 <td>Device Restart</td>
 <td style="text-align: center;">—</td>
 <td style="text-align: center;">✅</td>
 <td>Restarts the meter (Device Reset) or returns it to factory settings (Device Factory Settings).</td>
-</tr>
-<tr>
-<td>—</td>
-<td>Tag Repair (Page 04 ← 03 00 FE)</td>
-<td style="text-align: center;">—</td>
-<td style="text-align: center;">✅</td>
-<td>Repairs a meter NFC tag that was left blank. Listed only on Android, and only when the meter's capabilities cannot be read.</td>
 </tr>
 </tbody>
 </table>
@@ -2229,7 +2189,6 @@
 <table>
 <thead>
 <tr>
-<th>Code</th>
 <th>Command</th>
 <th style="text-align: center;">Read</th>
 <th style="text-align: center;">Write</th>
@@ -2238,35 +2197,30 @@
 </thead>
 <tbody>
 <tr>
-<td>05</td>
 <td>Consumption</td>
 <td style="text-align: center;">✅</td>
 <td style="text-align: center;">✅</td>
 <td>Reads or changes the total consumption in m³.</td>
 </tr>
 <tr>
-<td>19</td>
 <td>Hourly Log (48 h)</td>
 <td style="text-align: center;">—</td>
 <td style="text-align: center;">✅</td>
 <td>Gets the hourly records of the last 1–48 hours. You choose the log type (consumption, temperature, battery, sensor data) and the number of hours. It is listed under <strong>Write</strong> but does not change the meter's settings.</td>
 </tr>
 <tr>
-<td>23</td>
 <td>Ultrasonic Consumption</td>
 <td style="text-align: center;">✅</td>
 <td style="text-align: center;">✅</td>
 <td>Reads or changes the total consumption on ultrasonic meters. Example: 12.345 = 12 m³ 345 litres.</td>
 </tr>
 <tr>
-<td>08</td>
 <td>Pulse Resolution</td>
 <td style="text-align: center;">✅</td>
 <td style="text-align: center;">✅</td>
 <td>Reads or sets how much water one pulse stands for: LT, 10LT, 100LT, M3.</td>
 </tr>
 <tr>
-<td>09</td>
 <td>Index Over Value</td>
 <td style="text-align: center;">✅</td>
 <td style="text-align: center;">✅</td>
@@ -2278,7 +2232,6 @@
 <table>
 <thead>
 <tr>
-<th>Code</th>
 <th>Command</th>
 <th style="text-align: center;">Read</th>
 <th style="text-align: center;">Write</th>
@@ -2287,42 +2240,36 @@
 </thead>
 <tbody>
 <tr>
-<td>15</td>
 <td>NMIS Signal Strength</td>
 <td style="text-align: center;">✅</td>
 <td style="text-align: center;">—</td>
 <td>Reads the signal strength of the sensor's two coils.</td>
 </tr>
 <tr>
-<td>16</td>
 <td>NMIS Sensor Trans Count</td>
 <td style="text-align: center;">✅</td>
 <td style="text-align: center;">—</td>
 <td>Reads the pointer position detected by the sensor.</td>
 </tr>
 <tr>
-<td>1B</td>
 <td>NMIS Sensor Config</td>
 <td style="text-align: center;">✅</td>
 <td style="text-align: center;">✅</td>
 <td>Reads or sets the sensor's sampling and coil times.</td>
 </tr>
 <tr>
-<td>14</td>
 <td>NMIS Sensor Start</td>
 <td style="text-align: center;">—</td>
 <td style="text-align: center;">✅</td>
 <td>Starts the sensor setup; there is no value to enter.</td>
 </tr>
 <tr>
-<td>27</td>
 <td>Air Temperature Log</td>
 <td style="text-align: center;">✅</td>
 <td style="text-align: center;">—</td>
 <td>Reads the recorded minimum and maximum air temperatures (°C).</td>
 </tr>
 <tr>
-<td>28</td>
 <td>Water Temperature Log</td>
 <td style="text-align: center;">✅</td>
 <td style="text-align: center;">—</td>
@@ -2334,7 +2281,6 @@
 <table>
 <thead>
 <tr>
-<th>Code</th>
 <th>Command</th>
 <th style="text-align: center;">Read</th>
 <th style="text-align: center;">Write</th>
@@ -2343,70 +2289,60 @@
 </thead>
 <tbody>
 <tr>
-<td>06</td>
 <td>Daily Trigger Limit</td>
 <td style="text-align: center;">✅</td>
 <td style="text-align: center;">✅</td>
 <td>Reads or sets how many times a day the meter button can trigger a transmission (0–255).</td>
 </tr>
 <tr>
-<td>07</td>
 <td>Reset Daily Count</td>
 <td style="text-align: center;">✅</td>
 <td style="text-align: center;">✅</td>
 <td>Reads how many times the button was used that day. Writing resets the count; there is no value to enter.</td>
 </tr>
 <tr>
-<td>0A</td>
 <td>NB-IoT / GPRS Mode</td>
 <td style="text-align: center;">✅</td>
 <td style="text-align: center;">✅</td>
 <td>Reads or changes whether the meter communicates over NB-IoT or GPRS.</td>
 </tr>
 <tr>
-<td>0B</td>
 <td>NB-IoT Band</td>
 <td style="text-align: center;">✅</td>
 <td style="text-align: center;">✅</td>
 <td>Reads or sets the NB-IoT band in use (hex value).</td>
 </tr>
 <tr>
-<td>0F</td>
 <td>GSM IP Address</td>
 <td style="text-align: center;">✅</td>
 <td style="text-align: center;">✅</td>
 <td>Reads or sets the IP address of the server the meter sends data to.</td>
 </tr>
 <tr>
-<td>10</td>
 <td>GSM Port</td>
 <td style="text-align: center;">✅</td>
 <td style="text-align: center;">✅</td>
 <td>Reads or sets the port number of that server.</td>
 </tr>
 <tr>
-<td>11</td>
 <td>GSM APN</td>
 <td style="text-align: center;">✅</td>
 <td style="text-align: center;">✅</td>
 <td>Reads or sets the APN name of the SIM card operator.</td>
 </tr>
 <tr>
-<td>12</td>
 <td>FTP IP Address</td>
 <td style="text-align: center;">✅</td>
 <td style="text-align: center;">✅</td>
 <td>Reads or sets the IP address of the FTP server.</td>
 </tr>
 <tr>
-<td>13</td>
 <td>FTP Port</td>
 <td style="text-align: center;">✅</td>
 <td style="text-align: center;">✅</td>
 <td>Reads or sets the port number of the FTP server.</td>
 </tr>
 <tr>
-<td>1A</td>
 <td>GSM Last Connection Time</td>
 <td style="text-align: center;">—</td>
 <td style="text-align: center;">✅</td>
@@ -2418,7 +2354,6 @@
 <table>
 <thead>
 <tr>
-<th>Code</th>
 <th>Command</th>
 <th style="text-align: center;">Read</th>
 <th style="text-align: center;">Write</th>
@@ -2427,35 +2362,30 @@
 </thead>
 <tbody>
 <tr>
-<td>1D</td>
 <td>LoRaWAN Connection</td>
 <td style="text-align: center;">✅</td>
 <td style="text-align: center;">✅</td>
 <td>Reads or sets the LoRa, ADR, OTAA and time update status, and the connection and random periods. Periods are in minutes and must be at least 60. Only the fields you tick are written.</td>
 </tr>
 <tr>
-<td>1E</td>
 <td>LoRaWAN Key</td>
 <td style="text-align: center;">✅</td>
 <td style="text-align: center;">✅</td>
 <td>Reads or changes the keys used to join the LoRaWAN network (App Key, ABP Key, App EUI). Only the fields you tick are written.</td>
 </tr>
 <tr>
-<td>1F</td>
 <td>LoRaWAN Dynamic Payload</td>
 <td style="text-align: center;">✅</td>
 <td style="text-align: center;">✅</td>
 <td>Reads or changes the setting that defines what data is sent over LoRaWAN.</td>
 </tr>
 <tr>
-<td>20</td>
 <td>LoRaWAN Manual Trigger</td>
 <td style="text-align: center;">✅</td>
 <td style="text-align: center;">✅</td>
 <td>Reads or sets the daily limit of button transmissions over LoRaWAN (0–255). Writing also resets the daily count.</td>
 </tr>
 <tr>
-<td>25</td>
 <td>LoRaWAN Region</td>
 <td style="text-align: center;">✅</td>
 <td style="text-align: center;">—</td>
@@ -2467,7 +2397,6 @@
 <table>
 <thead>
 <tr>
-<th>Code</th>
 <th>Command</th>
 <th style="text-align: center;">Read</th>
 <th style="text-align: center;">Write</th>
@@ -2476,7 +2405,6 @@
 </thead>
 <tbody>
 <tr>
-<td>21</td>
 <td>Sigfox Connection</td>
 <td style="text-align: center;">✅</td>
 <td style="text-align: center;">✅</td>
@@ -2488,7 +2416,6 @@
 <table>
 <thead>
 <tr>
-<th>Code</th>
 <th>Command</th>
 <th style="text-align: center;">Read</th>
 <th style="text-align: center;">Write</th>
@@ -2497,32 +2424,10 @@
 </thead>
 <tbody>
 <tr>
-<td>1C</td>
 <td>RF Config</td>
 <td style="text-align: center;">✅</td>
 <td style="text-align: center;">✅</td>
 <td>Turns RF broadcasting on or off; reads or sets the broadcast period (30–65535 seconds) and the RF type (Baylan or WMBUS).</td>
-</tr>
-</tbody>
-</table>
-<h3 id="other">Other<a class="headerlink" href="#other" title="Permanent link">&para;</a></h3>
-<table>
-<thead>
-<tr>
-<th>Code</th>
-<th>Command</th>
-<th style="text-align: center;">Read</th>
-<th style="text-align: center;">Write</th>
-<th>What it does</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>—</td>
-<td>Custom Command</td>
-<td style="text-align: center;">✅</td>
-<td style="text-align: center;">✅</td>
-<td>Sends a command that is not on the list by its code. Use it only with a code given by Baylan technical support.</td>
 </tr>
 </tbody>
 </table>

@@ -1269,17 +1269,6 @@
   
 </li>
         
-          <li class="md-nav__item">
-  <a href="#diger" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Diğer
-      
-    </span>
-  </a>
-  
-</li>
-        
       </ul>
     </nav>
   
@@ -2017,17 +2006,6 @@
   
 </li>
         
-          <li class="md-nav__item">
-  <a href="#diger" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Diğer
-      
-    </span>
-  </a>
-  
-</li>
-        
       </ul>
     </nav>
   
@@ -2138,7 +2116,6 @@
 <table>
 <thead>
 <tr>
-<th>Kod</th>
 <th>Komut</th>
 <th style="text-align: center;">Oku</th>
 <th style="text-align: center;">Yaz</th>
@@ -2147,81 +2124,64 @@
 </thead>
 <tbody>
 <tr>
-<td>01</td>
 <td>Sayaç Numarası</td>
 <td style="text-align: center;">✅</td>
 <td style="text-align: center;">✅</td>
 <td>8 haneli sayaç numarasını okur veya değiştirir.</td>
 </tr>
 <tr>
-<td>22</td>
 <td>Sayaç Durumu(Aktif/Pasif)</td>
 <td style="text-align: center;">✅</td>
 <td style="text-align: center;">✅</td>
 <td>Sayacın aktif mi pasif mi olduğunu okur. Yazarken sayaç numarası girilir, sayaç aktif veya pasif yapılır; istenirse tüketim de sıfırlanır.</td>
 </tr>
 <tr>
-<td>02</td>
 <td>Uyarılar</td>
 <td style="text-align: center;">✅</td>
 <td style="text-align: center;">✅</td>
 <td>Sayaçtaki uyarıları okur (ör. manyetik müdahale, kaçak, pil düşük). Yazınca uyarılar sıfırlanır; değer girilmez.</td>
 </tr>
 <tr>
-<td>26</td>
 <td>Ultrasonik Uyarılar</td>
 <td style="text-align: center;">✅</td>
 <td style="text-align: center;">✅</td>
 <td>Ultrasonik sayaçlarda aynı işi yapar.</td>
 </tr>
 <tr>
-<td>03</td>
 <td>Tarih-Saat</td>
 <td style="text-align: center;">✅</td>
 <td style="text-align: center;">✅</td>
 <td>Sayacın tarih ve saatini okur veya ayarlar.</td>
 </tr>
 <tr>
-<td>04</td>
 <td>Versiyon</td>
 <td style="text-align: center;">✅</td>
 <td style="text-align: center;">—</td>
 <td>Sayacın yazılım sürümünü okur.</td>
 </tr>
 <tr>
-<td>24</td>
 <td>Operation Menu</td>
 <td style="text-align: center;">✅</td>
 <td style="text-align: center;">✅</td>
 <td>Sayacın işlem menüsünün açık olup olmadığını okur; menüyü açar veya kapatır.</td>
 </tr>
 <tr>
-<td>0D</td>
 <td>Pil Durumu</td>
 <td style="text-align: center;">✅</td>
 <td style="text-align: center;">—</td>
 <td>Pil gerilimini volt olarak okur.</td>
 </tr>
 <tr>
-<td>0C</td>
 <td>Reset Sayısı</td>
 <td style="text-align: center;">✅</td>
 <td style="text-align: center;">✅</td>
 <td>Sayacın kaç kez yeniden başladığını gösteren değeri okur veya değiştirir.</td>
 </tr>
 <tr>
-<td>0E</td>
 <td>Sayaç Restart Komutu</td>
 <td style="text-align: center;">—</td>
 <td style="text-align: center;">✅</td>
 <td>Sayacı yeniden başlatır (Device Reset) veya fabrika ayarlarına döndürür (Device Factory Settings).</td>
-</tr>
-<tr>
-<td>—</td>
-<td>Etiket Onarımı (Sayfa 04 ← 03 00 FE)</td>
-<td style="text-align: center;">—</td>
-<td style="text-align: center;">✅</td>
-<td>Sayacın boş kalmış NFC etiketini onarır. Yalnızca Android'de ve sayacın özellikleri okunamadığında listede görünür.</td>
 </tr>
 </tbody>
 </table>
@@ -2229,7 +2189,6 @@
 <table>
 <thead>
 <tr>
-<th>Kod</th>
 <th>Komut</th>
 <th style="text-align: center;">Oku</th>
 <th style="text-align: center;">Yaz</th>
@@ -2238,35 +2197,30 @@
 </thead>
 <tbody>
 <tr>
-<td>05</td>
 <td>Tüketim</td>
 <td style="text-align: center;">✅</td>
 <td style="text-align: center;">✅</td>
 <td>Toplam tüketimi m³ olarak okur veya değiştirir.</td>
 </tr>
 <tr>
-<td>19</td>
 <td>Saatlik Log (48 Saat)</td>
 <td style="text-align: center;">—</td>
 <td style="text-align: center;">✅</td>
 <td>Son 1–48 saatin saatlik kayıtlarını getirir. Log tipi (tüketim, sıcaklık, pil, sensör verileri) ve saat sayısı seçilir. <strong>Yaz</strong> altında durur ama sayacın ayarını değiştirmez.</td>
 </tr>
 <tr>
-<td>23</td>
 <td>Ultrasonic Consumption</td>
 <td style="text-align: center;">✅</td>
 <td style="text-align: center;">✅</td>
 <td>Ultrasonik sayaçlarda toplam tüketimi okur veya değiştirir. Örnek: 12,345 = 12 m³ 345 litre.</td>
 </tr>
 <tr>
-<td>08</td>
 <td>Pals Çarpanı</td>
 <td style="text-align: center;">✅</td>
 <td style="text-align: center;">✅</td>
 <td>Bir palsın kaç litreye karşılık geldiğini okur veya ayarlar: LT, 10LT, 100LT, M3.</td>
 </tr>
 <tr>
-<td>09</td>
 <td>Tambur Sayısı</td>
 <td style="text-align: center;">✅</td>
 <td style="text-align: center;">✅</td>
@@ -2278,7 +2232,6 @@
 <table>
 <thead>
 <tr>
-<th>Kod</th>
 <th>Komut</th>
 <th style="text-align: center;">Oku</th>
 <th style="text-align: center;">Yaz</th>
@@ -2287,42 +2240,36 @@
 </thead>
 <tbody>
 <tr>
-<td>15</td>
 <td>Sensör Sinyal Gücü</td>
 <td style="text-align: center;">✅</td>
 <td style="text-align: center;">—</td>
 <td>Sensörün iki bobininin sinyal gücünü okur.</td>
 </tr>
 <tr>
-<td>16</td>
 <td>Sensör İbre Konumu</td>
 <td style="text-align: center;">✅</td>
 <td style="text-align: center;">—</td>
 <td>Sensörün algıladığı ibre konumunu okur.</td>
 </tr>
 <tr>
-<td>1B</td>
 <td>Sensör Ayarı</td>
 <td style="text-align: center;">✅</td>
 <td style="text-align: center;">✅</td>
 <td>Sensörün örnekleme ve bobin sürelerini okur veya ayarlar.</td>
 </tr>
 <tr>
-<td>14</td>
 <td>Sensör Kurulumu Başlat</td>
 <td style="text-align: center;">—</td>
 <td style="text-align: center;">✅</td>
 <td>Sensör kurulumunu başlatır; değer girilmez.</td>
 </tr>
 <tr>
-<td>27</td>
 <td>Air Temperature Log</td>
 <td style="text-align: center;">✅</td>
 <td style="text-align: center;">—</td>
 <td>Kayıtlı en düşük ve en yüksek hava sıcaklıklarını okur (°C).</td>
 </tr>
 <tr>
-<td>28</td>
 <td>Water Temperature Log</td>
 <td style="text-align: center;">✅</td>
 <td style="text-align: center;">—</td>
@@ -2334,7 +2281,6 @@
 <table>
 <thead>
 <tr>
-<th>Kod</th>
 <th>Komut</th>
 <th style="text-align: center;">Oku</th>
 <th style="text-align: center;">Yaz</th>
@@ -2343,70 +2289,60 @@
 </thead>
 <tbody>
 <tr>
-<td>06</td>
 <td>Günlük Buton Limiti</td>
 <td style="text-align: center;">✅</td>
 <td style="text-align: center;">✅</td>
 <td>Sayaç düğmesiyle günde en fazla kaç kez gönderim yapılabileceğini okur veya ayarlar (0–255).</td>
 </tr>
 <tr>
-<td>07</td>
 <td>Günlük Buton Sayısı</td>
 <td style="text-align: center;">✅</td>
 <td style="text-align: center;">✅</td>
 <td>Düğmenin gün içinde kaç kez kullanıldığını okur. Yazınca sayı sıfırlanır; değer girilmez.</td>
 </tr>
 <tr>
-<td>0A</td>
 <td>NB-IoT / GPRS Modu</td>
 <td style="text-align: center;">✅</td>
 <td style="text-align: center;">✅</td>
 <td>Sayacın NB-IoT ile mi GPRS ile mi haberleştiğini okur veya değiştirir.</td>
 </tr>
 <tr>
-<td>0B</td>
 <td>NB-IoT Bandı</td>
 <td style="text-align: center;">✅</td>
 <td style="text-align: center;">✅</td>
 <td>Kullanılan NB-IoT bandını okur veya ayarlar (hex değer).</td>
 </tr>
 <tr>
-<td>0F</td>
 <td>GSM IP Adresi</td>
 <td style="text-align: center;">✅</td>
 <td style="text-align: center;">✅</td>
 <td>Sayacın veri gönderdiği sunucunun IP adresini okur veya ayarlar.</td>
 </tr>
 <tr>
-<td>10</td>
 <td>GSM Portu</td>
 <td style="text-align: center;">✅</td>
 <td style="text-align: center;">✅</td>
 <td>Aynı sunucunun port numarasını okur veya ayarlar.</td>
 </tr>
 <tr>
-<td>11</td>
 <td>GSM APN</td>
 <td style="text-align: center;">✅</td>
 <td style="text-align: center;">✅</td>
 <td>SIM kart operatörünün APN adını okur veya ayarlar.</td>
 </tr>
 <tr>
-<td>12</td>
 <td>FTP IP Adresi</td>
 <td style="text-align: center;">✅</td>
 <td style="text-align: center;">✅</td>
 <td>FTP sunucusunun IP adresini okur veya ayarlar.</td>
 </tr>
 <tr>
-<td>13</td>
 <td>FTP Portu</td>
 <td style="text-align: center;">✅</td>
 <td style="text-align: center;">✅</td>
 <td>FTP sunucusunun port numarasını okur veya ayarlar.</td>
 </tr>
 <tr>
-<td>1A</td>
 <td>Son Bağlantı Zamanı</td>
 <td style="text-align: center;">—</td>
 <td style="text-align: center;">✅</td>
@@ -2418,7 +2354,6 @@
 <table>
 <thead>
 <tr>
-<th>Kod</th>
 <th>Komut</th>
 <th style="text-align: center;">Oku</th>
 <th style="text-align: center;">Yaz</th>
@@ -2427,35 +2362,30 @@
 </thead>
 <tbody>
 <tr>
-<td>1D</td>
 <td>Lora Bağlantı Periyodu</td>
 <td style="text-align: center;">✅</td>
 <td style="text-align: center;">✅</td>
 <td>LoRa, ADR, OTAA ve saat güncelleme durumlarını, bağlantı ve rastgele gönderim periyodunu okur veya ayarlar. Periyotlar dakikadır, en az 60 olmalıdır. Yalnızca işaretlediğiniz alanlar yazılır.</td>
 </tr>
 <tr>
-<td>1E</td>
 <td>LoRaWAN Anahtarı</td>
 <td style="text-align: center;">✅</td>
 <td style="text-align: center;">✅</td>
 <td>LoRaWAN ağına katılım anahtarlarını (App Key, ABP Key, App EUI) okur veya değiştirir. Yalnızca işaretlediğiniz alanlar yazılır.</td>
 </tr>
 <tr>
-<td>1F</td>
 <td>LoRaWAN Dinamik Yük</td>
 <td style="text-align: center;">✅</td>
 <td style="text-align: center;">✅</td>
 <td>LoRaWAN ile gönderilen verinin içeriğini belirleyen ayarı okur veya değiştirir.</td>
 </tr>
 <tr>
-<td>20</td>
 <td>LoRaWAN Manuel Buton Limit</td>
 <td style="text-align: center;">✅</td>
 <td style="text-align: center;">✅</td>
 <td>LoRaWAN'da düğmeyle günlük gönderim limitini okur veya ayarlar (0–255). Yazınca günlük sayı da sıfırlanır.</td>
 </tr>
 <tr>
-<td>25</td>
 <td>LoRaWAN Region</td>
 <td style="text-align: center;">✅</td>
 <td style="text-align: center;">—</td>
@@ -2467,7 +2397,6 @@
 <table>
 <thead>
 <tr>
-<th>Kod</th>
 <th>Komut</th>
 <th style="text-align: center;">Oku</th>
 <th style="text-align: center;">Yaz</th>
@@ -2476,7 +2405,6 @@
 </thead>
 <tbody>
 <tr>
-<td>21</td>
 <td>Sigfox Bağlantı Periyodu</td>
 <td style="text-align: center;">✅</td>
 <td style="text-align: center;">✅</td>
@@ -2488,7 +2416,6 @@
 <table>
 <thead>
 <tr>
-<th>Kod</th>
 <th>Komut</th>
 <th style="text-align: center;">Oku</th>
 <th style="text-align: center;">Yaz</th>
@@ -2497,32 +2424,10 @@
 </thead>
 <tbody>
 <tr>
-<td>1C</td>
 <td>RF Ayarı</td>
 <td style="text-align: center;">✅</td>
 <td style="text-align: center;">✅</td>
 <td>RF yayınını açar veya kapatır; yayın periyodunu (30–65535 saniye) ve RF tipini (Baylan veya WMBUS) okur veya ayarlar.</td>
-</tr>
-</tbody>
-</table>
-<h3 id="diger">Diğer<a class="headerlink" href="#diger" title="Permanent link">&para;</a></h3>
-<table>
-<thead>
-<tr>
-<th>Kod</th>
-<th>Komut</th>
-<th style="text-align: center;">Oku</th>
-<th style="text-align: center;">Yaz</th>
-<th>Ne işe yarar</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>—</td>
-<td>Özel Komut</td>
-<td style="text-align: center;">✅</td>
-<td style="text-align: center;">✅</td>
-<td>Listede olmayan bir komutu koduyla gönderir. Yalnızca Baylan teknik desteğinin verdiği kodla kullanın.</td>
 </tr>
 </tbody>
 </table>
